@@ -60,7 +60,3 @@ autocare/
 
 * **Admin:** `admin` / `admin123`
 * **Staff:** `staff` / `admin123`
-
-```
-
-```
